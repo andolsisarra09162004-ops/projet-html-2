@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial site web</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <u1>
+                <li><a href ="#Accueil"> Accueil</a></li>
+                <li><a href ="#Voitures">Nos voitures</a></li>
+                <li><a href="#Catalogue">Catalogue</li>
+                <li><a href="#contact">Contact</li>
+            </u1>
+        </nav>
+    </header>
+    <section id ="Accueil">
+        <h1><b>Bienvenue chez AutoVente</b></h1>
+        <p>Decouvrez nos meilleurs voitures neuves et d'occasion</p>
+        <video width="600" height="600"controls>
+            <source src ="BMW.mp4"type ="video/mp4">
+
+        </video>
+    </section>
+    <section id ="Voitures">
+        <h2> Nos meilleurs offres</h2>
+        <div style ="background-color: aqua;">
+            <u1>
+            <li>Toyota Yaris 2022 - 50000 Km - 70000dt</li>
+            <li>BMW serie 3 2020 - 30000Km -87000dt</li>
+            <li>Mercedes AMG -0000-120000dt</li>
+        </u1>
+
+        </div>
+        
+        <p><b>Mercedes AMG NEW </b></p>
+        <video width="600" height="600"controls>
+            <source src="mercedes.mp4"type="video/mp4">
+        </video>
+        <p><b>Toyota Yaris</b></p>
+        <img src ="Yaris.jpeg" alt ="Toyota"width="400"height="400">
+        
+
+
+    </section>
+    <section id ="Catalogue">
+        <h2><b>Catalogue des voitures</b></h2>
+        <table border="1">
+            <tr>
+                <th>Marque</th>
+                <th>Modele</th>
+                <th>Année</th>
+                <th>Kilometrage</th>
+                <th>Prix</th>
+            </tr>
+            <tr>
+                <td>Toyota</td>
+                <td>Corolla</td>
+                <td>2021</td>
+                <td>20000Km</td>
+                <td>42000dt</td>
+            </tr>
+            <tr>
+                 <td>Mercedes</td>
+                 <td>Classe C</td>
+                 <td>2019</td>
+                 <td>45 000 km</td>
+                 <td>27 000</td>
+            </tr>
+            <tr>
+                <td>Peugeot</td>
+                <td>308</td>
+                <td>2022</td>
+                <td>10 000 km</td>
+                <td>19 000</td>
+            </tr>
+           
+        </table>
+
+    </section>
+    <section id="Contact">
+        <h2><b>Contact/Demande d'achat</b></h2>
+        <br>
+        <forum>
+            <label for="name"> Nom complet:</label><br>
+            <input type="name" id="name" name="name" required>
+            <br><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="#" name="email" required>
+            <br><br>
+            <label for ="car">Choisir un modéle </label><br>
+            <select id ="car"name="car">
+                <option value="Toyota">Toyota corolla</option>
+                <option value="BMW">BMW serie 3</option>
+                <option value="audi">Audi A4</option>
+                <option value="peugeot">Peugeot 308</option>
+            </select><br><br>
+            <label for="message">Message:</label><br>
+            <textarea for ="message" id="#"></textarea>
+            <br><br>
+            <input type="submit" value ="Envoyer ma demande">
+        </forum>
+    </section>
+    <footer>
+        <p>&copy; 2025 AutoVente - Tous droits réservés</p>
+    <p>Suivez-nous sur <a href="https://www.facebook.com" target="_blank">Facebook</a> | 
+       <a href="https://www.instagram.com" target="_blank">Instagram</a></p>
+
+    </footer>
+    
+    
+</body>
+</html>
